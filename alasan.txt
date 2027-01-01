@@ -1,0 +1,47 @@
+Nama depan tidak sesuai (suket kanwil)
+Nama tidak sesuai (suket kanwil)
+Nama ke 2/nama ayah tidak sesuai (suket kanwil)
+Nama 1 suku kata pada halaman ID paspor (sertakan endorsment)
+Tanggal lahir tidak sesuai (suket kanwil)
+Bulan lahir tidak sesuai (suket kanwil)
+Tahun lahir tidak sesuai (suket kanwil)
+Tanggal bulan tahun lahir tidak sesuai (BAP)
+Tanggal bulan tidak sesuai (suket kanwil)
+Tanggal lahir update ke pendaftaran
+Bulan lahir update ke pendaftaran
+Tahun lahir update ke pendaftaran
+Jenis Kelamin dipaspor tidak sesuai (lampirkan endorstment)
+Tempat dikeluarkan paspor tidak sesuai (Harus sesuai)
+Tempat lahir tidak sesuai (Harus sesuai)
+Nomor Paspor tidak sesuai (Perbaiki)
+Cahaya hologram di paspor menutup teks (tap ulang paspor)
+Paspor Expired (Harus ganti)
+"masa berlaku 06 November 2026"
+Paspor Beda (Harus sesuai)
+Nomor paspor di endorsment tidak sesuai (Perbaiki/scan ulang)
+Nama entry data paspor tidak sesuai endorsment (Harus sesuai paspor)
+Nama entry data tidak sesuai (tap ulang paspor)
+Nomor MRZ tidak sesuai (Perbaiki)
+MRZ perbaiki sesuaikan nama
+Foto tidak ada
+Foto berbeda
+Foto upload ulang
+Foto jilbab sama dengan warna latar belakang
+Foto ada steples
+Foto ada tulisan
+Foto memakai peci
+Foto buram
+Foto terpotong
+Foto ada hologram menutupi wajah
+Foto memakai kacamata
+Foto bergaris
+(Nama di bukti VisaBio perbeda sedikit tidak masalah dan nomor paspor WAJIB SESUAI pada ID Paspor)
+Nomor paspor di biovisa tidak sesuai
+Biovisa tidak sesuai (Upload ulang)
+Biovisa sedang under review
+Biovisa tidak ada
+Nomor paspor dibiovisa salah
+No. enrollment di biovisa tidak ada
+Tahun di Biovisa sudah expired (tap ulang)
+
+
